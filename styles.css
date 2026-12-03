@@ -1,0 +1,92 @@
+#hero {
+    background-image: url("./test-hero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.9;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #bc923c;
+}
+
+#highlights-container {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility Styles & Modifiers */
+body.access-text-lg { 
+    font-size: 1.15rem; 
+}
+
+body.access-text-xl { 
+    font-size: 1.3rem; 
+}
+
+body.access-high-contrast { 
+    background-color: #000000 !important; 
+    color: #ffff00 !important; 
+}
+
+body.access-high-contrast * { 
+    background-color: #000000 !important; 
+    color: #ffff00 !important; 
+    border-color: #ffff00 !important; 
+}
+
+body.access-high-contrast img,
+body.access-high-contrast .relative > div.absolute { 
+    background-color: transparent !important; 
+}
+
+body.access-neg-contrast { 
+    background-color: #000000 !important; 
+    color: #ffffff !important; 
+}
+
+body.access-neg-contrast * { 
+    background-color: #000000 !important; 
+    color: #ffffff !important; 
+    border-color: #ffffff !important; 
+}
+
+body.access-neg-contrast img,
+body.access-neg-contrast .relative > div.absolute { 
+    background-color: transparent !important; 
+}
+
+body.access-underline-links a { 
+    text-decoration: underline !important; 
+    text-underline-offset: 3px; 
+}
+
+body.access-bold-text * { 
+    font-weight: 700 !important; 
+}
+
+/* Grayscale applied via wrapper or class without breaking fixed positioning */
+body.access-melnbalts #page-content-wrapper { 
+    filter: grayscale(100%); 
+}
