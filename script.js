@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Dynamic copyright year
+    // 1. Dynamic copyright year
     document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
     // Element selectors
